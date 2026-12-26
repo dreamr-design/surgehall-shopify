@@ -1,0 +1,102 @@
+<section class="section" aria-labelledby="zones-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="zones-title">Every class is coded by <span class="slant">heart rate.</span></h2>
+          <p class="lead muted">{{ section.settings.text_2 }}</p>
+        </div>
+        <ol class="zones">
+          <li class="zone z1"><span class="zone__bar"></span><span class="zone__tag">Z1</span><h3>{{ section.settings.heading }}</h3><strong>50 to 60% max HR</strong><p>{{ section.settings.text_3 }}</p></li>
+          <li class="zone z2"><span class="zone__bar"></span><span class="zone__tag">Z2</span><h3>{{ section.settings.heading_2 }}</h3><strong>60 to 70% max HR</strong><p>{{ section.settings.text_4 }}</p></li>
+          <li class="zone z3"><span class="zone__bar"></span><span class="zone__tag">Z3</span><h3>{{ section.settings.heading_3 }}</h3><strong>70 to 80% max HR</strong><p>{{ section.settings.text_5 }}</p></li>
+          <li class="zone z4"><span class="zone__bar"></span><span class="zone__tag">Z4</span><h3>{{ section.settings.heading_4 }}</h3><strong>80 to 90% max HR</strong><p>{{ section.settings.text_6 }}</p></li>
+          <li class="zone z5"><span class="zone__bar"></span><span class="zone__tag">Z5</span><h3>{{ section.settings.heading_5 }}</h3><strong>90 to 100% max HR</strong><p>{{ section.settings.text_7 }}</p></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Every class is coded...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The Surgehall method"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Strap on a monitor and your effort shows up on the big screen, colored by zone. Coaches call the zone, not the weight, so a first-timer and a marathoner share one floor and both leave wrecked in the right way."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Warm"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Breathing easy. Warm-ups, mobility, and the recovery between rounds."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Base"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "The all-day pace that builds your engine. You could still hold a conversation."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Tempo"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Strength work lives here. Short sentences only."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Threshold"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Hard and holdable, for now. Ride and Row spend their best minutes here."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Redline"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "All out, in short bursts. Ignite visits often and leaves quickly."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Every class is coded...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

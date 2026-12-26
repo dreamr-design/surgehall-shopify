@@ -1,0 +1,48 @@
+<article class="post">
+      <header class="page-hero post-head dark">
+        <span class="reg reg--tr" aria-hidden="true">+</span>
+        <div class="wrap">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1>{{ article.title | escape }}</h1>
+          <p class="post-meta"><span>From the Surgehall coaches</span><span>{{ article.published_at | date: '%B %-d, %Y' }}</span></p>
+        </div>
+      </header>
+      <div class="zonebar"></div>
+
+      <div class="wrap post-wrap">
+        <figure class="post-lead">
+          <img src="{% if article.image %}{{ article.image | image_url: width: 1200 }}{% else %}{{ 'img-blog-zones-from-a-test.svg' | asset_url }}{% endif %}" alt="{% if article.image %}{{ article.image.alt | escape }}{% else %}A heart rate line rising through colored zones and holding steady at a dashed threshold line{% endif %}" width="800" height="500">
+        </figure>
+
+        <div class="post-body">
+          {{ article.content }}
+        </div>
+
+        <a class="post-back" href="/blogs/news"><span class="arr" aria-hidden="true">&larr;</span> Back to The Zone Report</a>
+      </div>
+    </article>
+
+{% schema %}
+{
+  "name": "Post",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The Zone Report"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "article"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Post",
+      "category": "A Zone Report post: Surgehall Athletic Club"
+    }
+  ]
+}
+{% endschema %}

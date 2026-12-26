@@ -1,0 +1,90 @@
+<section class="section flush-top" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="faq-title">Questions, <span class="slant">answered.</span></h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What happens in my free first class?</summary>
+            <p>{{ section.settings.text_2 }}</p>
+          </details>
+          <details>
+            <summary>Do I need to be fit to start?</summary>
+            <p>{{ section.settings.text_3 }}</p>
+          </details>
+          <details>
+            <summary>How does the heart-rate strap work?</summary>
+            <p>{{ section.settings.text_4 }}</p>
+          </details>
+          <details>
+            <summary>Can I freeze or cancel my membership?</summary>
+            <p>{{ section.settings.text_5 }}</p>
+          </details>
+          <details>
+            <summary>What is the late cancel policy?</summary>
+            <p>{{ section.settings.text_6 }}</p>
+          </details>
+          <details>
+            <summary>Do you offer student, first responder, or company rates?</summary>
+            <p>{{ section.settings.text_7 }}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Questions, answered.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Before you sweat"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Arrive ten minutes early. A coach fits your heart-rate strap, shows you the zone screen, and walks you through the moves. You take the class like everyone else, then get your zone report by email. No sales pitch at the door."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "No. Zones are personal, so your zone 4 is set by your own heart, not by the person on the next bike. Coaches scale every movement, and plenty of members started with Flow before trying Ignite."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "It clips around your chest and pairs with the studio screens by itself. Pack and Starter members borrow one each visit. Unlimited and Athlete members get their own to keep, which also works with most running watches."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Monthly plans cancel with 30 days notice, no fee. Starter 8 can freeze for one month a year and Unlimited or Athlete for two. Annual plans can be refunded for unused months after the first three."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Cancel at least eight hours before class and it costs nothing. Later than that, packs lose the credit and memberships pay a $15 fee, because someone on the waitlist could have had your spot."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Yes. Students, teachers, nurses, and first responders take 20% off any membership. Teams of five or more from one company get a group rate and a private class each quarter. Email us to set it up."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Questions, answered.",
+      "category": "Memberships and class packs: Surgehall Athletic Club"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,39 @@
+<section class="page-hero dark">
+      <div class="wrap about-hero">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1>Built in a tire shop by two coaches who <span class="slant">hated coasting.</span></h1>
+          <p class="lead">{{ section.settings.text_2 }}</p>
+        </div>
+        <figure class="duo">
+          <img width="1600" height="1067" data-natural src="{{ 'img-iron-floor.jpg' | asset_url }}" alt="Long racks of dumbbells running down a bright strength floor, with an athlete training in the background">
+          <figcaption>The Iron floor, Foundry Lane</figcaption>
+        </figure>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Built in a tire shop...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Our story"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Dani Reyes and Marcus Obi were tired of gyms where you could hide at the back for an hour. So they built a room where effort is visible, coaching is loud, and everyone leaves knowing exactly how hard they worked."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Built in a tire shop...",
+      "category": "About Surgehall: the story, the coaches, the rules of the floor"
+    }
+  ]
+}
+{% endschema %}

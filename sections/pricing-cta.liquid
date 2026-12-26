@@ -1,0 +1,43 @@
+<section class="section cta dark" aria-labelledby="cta-title">
+      <div class="wrap">
+        <ol class="countdown" aria-hidden="true"><li class="z2">3</li><li class="z3">2</li><li class="z4">1</li><li class="z5">GO</li></ol>
+        <h2 id="cta-title">Still deciding? <span class="slant">Try one.</span></h2>
+        <p class="lead muted">{{ section.settings.text }}</p>
+        <div class="btn-row">
+          <a class="btn" href="{{ routes.root_url }}#schedule">Pick a free class <span class="arr" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn--ghost" href="{{ section.settings.button_url | default: '/pages/about' }}">{{ section.settings.button | escape }}</a>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Still deciding? Try one.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Your first class is free on every plan. Come sweat, see your zones on the big screen, and pick a membership after."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Meet the coaches"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/about"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Still deciding? Try one.",
+      "category": "Memberships and class packs: Surgehall Athletic Club"
+    }
+  ]
+}
+{% endschema %}

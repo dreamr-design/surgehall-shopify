@@ -1,0 +1,522 @@
+<section class="section" id="schedule" aria-labelledby="schedule-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="schedule-title">Book the slot before it <span class="slant">books out.</span></h2>
+        </div>
+        <div class="board" data-tabs>
+          <div class="tabs" role="tablist" aria-label="Day of the week" hidden>
+            <button class="tab" type="button" role="tab" id="tab-mon" aria-controls="day-mon" aria-selected="true">{{ section.settings.button | escape }}</button>
+            <button class="tab" type="button" role="tab" id="tab-tue" aria-controls="day-tue" aria-selected="false" tabindex="-1">{{ section.settings.button_2 | escape }}</button>
+            <button class="tab" type="button" role="tab" id="tab-wed" aria-controls="day-wed" aria-selected="false" tabindex="-1">{{ section.settings.button_3 | escape }}</button>
+            <button class="tab" type="button" role="tab" id="tab-thu" aria-controls="day-thu" aria-selected="false" tabindex="-1">{{ section.settings.button_4 | escape }}</button>
+            <button class="tab" type="button" role="tab" id="tab-fri" aria-controls="day-fri" aria-selected="false" tabindex="-1">{{ section.settings.button_5 | escape }}</button>
+            <button class="tab" type="button" role="tab" id="tab-sat" aria-controls="day-sat" aria-selected="false" tabindex="-1">{{ section.settings.button_6 | escape }}</button>
+            <button class="tab" type="button" role="tab" id="tab-sun" aria-controls="day-sun" aria-selected="false" tabindex="-1">{{ section.settings.button_7 | escape }}</button>
+          </div>
+          <div class="day" role="tabpanel" id="day-mon" aria-labelledby="tab-mon" tabindex="0">
+            <h3>{{ section.settings.heading }}</h3>
+            <ul class="slots">
+              <li class="slot z5"><time>6:00 AM</time><span class="slot__class">Ignite</span><span class="slot__coach">Dani Reyes</span><span class="spots spots--low">3 left</span><a href="{{ section.settings.link_url | default: '/pages/contact' }}">{{ section.settings.link | escape }}</a></li>
+              <li class="slot z3"><time>12:15 PM</time><span class="slot__class">Iron</span><span class="slot__coach">Marcus Obi</span><span class="spots">9 left</span><a href="{{ section.settings.link_2_url | default: '/pages/contact' }}">{{ section.settings.link_2 | escape }}</a></li>
+              <li class="slot z4"><time>5:30 PM</time><span class="slot__class">Ride</span><span class="slot__coach">Priya Nandakumar</span><span class="spots spots--low">2 left</span><a href="{{ section.settings.link_3_url | default: '/pages/contact' }}">{{ section.settings.link_3 | escape }}</a></li>
+              <li class="slot z2"><time>7:00 PM</time><span class="slot__class">Flow</span><span class="slot__coach">Jess Albright</span><span class="spots">11 left</span><a href="{{ section.settings.link_4_url | default: '/pages/contact' }}">{{ section.settings.link_4 | escape }}</a></li>
+            </ul>
+          </div>
+          <div class="day" role="tabpanel" id="day-tue" aria-labelledby="tab-tue" tabindex="0">
+            <h3>{{ section.settings.heading_2 }}</h3>
+            <ul class="slots">
+              <li class="slot z3"><time>6:00 AM</time><span class="slot__class">Iron</span><span class="slot__coach">Kofi Mensah</span><span class="spots">6 left</span><a href="{{ section.settings.link_5_url | default: '/pages/contact' }}">{{ section.settings.link_5 | escape }}</a></li>
+              <li class="slot z4"><time>9:30 AM</time><span class="slot__class">Row</span><span class="slot__coach">Theo Lindqvist</span><span class="spots">8 left</span><a href="{{ section.settings.link_6_url | default: '/pages/contact' }}">{{ section.settings.link_6 | escape }}</a></li>
+              <li class="slot z5"><time>5:30 PM</time><span class="slot__class">Ignite</span><span class="slot__coach">Dani Reyes</span><span class="spots spots--low">Waitlist</span><a href="{{ section.settings.link_7_url | default: '/pages/contact' }}">{{ section.settings.link_7 | escape }}</a></li>
+              <li class="slot z4"><time>7:00 PM</time><span class="slot__class">Ride</span><span class="slot__coach">Priya Nandakumar</span><span class="spots">5 left</span><a href="{{ section.settings.link_8_url | default: '/pages/contact' }}">{{ section.settings.link_8 | escape }}</a></li>
+            </ul>
+          </div>
+          <div class="day" role="tabpanel" id="day-wed" aria-labelledby="tab-wed" tabindex="0">
+            <h3>{{ section.settings.heading_3 }}</h3>
+            <ul class="slots">
+              <li class="slot z4"><time>6:00 AM</time><span class="slot__class">Ride</span><span class="slot__coach">Priya Nandakumar</span><span class="spots spots--low">4 left</span><a href="{{ section.settings.link_9_url | default: '/pages/contact' }}">{{ section.settings.link_9 | escape }}</a></li>
+              <li class="slot z5"><time>12:15 PM</time><span class="slot__class">Ignite</span><span class="slot__coach">Kofi Mensah</span><span class="spots">10 left</span><a href="{{ section.settings.link_10_url | default: '/pages/contact' }}">{{ section.settings.link_10 | escape }}</a></li>
+              <li class="slot z3"><time>5:30 PM</time><span class="slot__class">Iron</span><span class="slot__coach">Marcus Obi</span><span class="spots spots--low">3 left</span><a href="{{ section.settings.link_11_url | default: '/pages/contact' }}">{{ section.settings.link_11 | escape }}</a></li>
+              <li class="slot z2"><time>7:00 PM</time><span class="slot__class">Flow</span><span class="slot__coach">Jess Albright</span><span class="spots">14 left</span><a href="{{ section.settings.link_12_url | default: '/pages/contact' }}">{{ section.settings.link_12 | escape }}</a></li>
+            </ul>
+          </div>
+          <div class="day" role="tabpanel" id="day-thu" aria-labelledby="tab-thu" tabindex="0">
+            <h3>{{ section.settings.heading_4 }}</h3>
+            <ul class="slots">
+              <li class="slot z5"><time>6:00 AM</time><span class="slot__class">Ignite</span><span class="slot__coach">Dani Reyes</span><span class="spots spots--low">1 left</span><a href="{{ section.settings.link_13_url | default: '/pages/contact' }}">{{ section.settings.link_13 | escape }}</a></li>
+              <li class="slot z2"><time>9:30 AM</time><span class="slot__class">Flow</span><span class="slot__coach">Jess Albright</span><span class="spots">12 left</span><a href="{{ section.settings.link_14_url | default: '/pages/contact' }}">{{ section.settings.link_14 | escape }}</a></li>
+              <li class="slot z4"><time>5:30 PM</time><span class="slot__class">Row</span><span class="slot__coach">Theo Lindqvist</span><span class="spots">7 left</span><a href="{{ section.settings.link_15_url | default: '/pages/contact' }}">{{ section.settings.link_15 | escape }}</a></li>
+              <li class="slot z3"><time>7:00 PM</time><span class="slot__class">Iron</span><span class="slot__coach">Kofi Mensah</span><span class="spots">5 left</span><a href="{{ section.settings.link_16_url | default: '/pages/contact' }}">{{ section.settings.link_16 | escape }}</a></li>
+            </ul>
+          </div>
+          <div class="day" role="tabpanel" id="day-fri" aria-labelledby="tab-fri" tabindex="0">
+            <h3>{{ section.settings.heading_5 }}</h3>
+            <ul class="slots">
+              <li class="slot z4"><time>6:00 AM</time><span class="slot__class">Row</span><span class="slot__coach">Theo Lindqvist</span><span class="spots">9 left</span><a href="{{ section.settings.link_17_url | default: '/pages/contact' }}">{{ section.settings.link_17 | escape }}</a></li>
+              <li class="slot z4"><time>12:15 PM</time><span class="slot__class">Ride</span><span class="slot__coach">Priya Nandakumar</span><span class="spots">6 left</span><a href="{{ section.settings.link_18_url | default: '/pages/contact' }}">{{ section.settings.link_18 | escape }}</a></li>
+              <li class="slot z5"><time>5:30 PM</time><span class="slot__class">Ignite</span><span class="slot__coach">Dani Reyes</span><span class="spots spots--low">4 left</span><a href="{{ section.settings.link_19_url | default: '/pages/contact' }}">{{ section.settings.link_19 | escape }}</a></li>
+              <li class="slot z3"><time>6:45 PM</time><span class="slot__class">Iron</span><span class="slot__coach">Marcus Obi</span><span class="spots">8 left</span><a href="{{ section.settings.link_20_url | default: '/pages/contact' }}">{{ section.settings.link_20 | escape }}</a></li>
+            </ul>
+          </div>
+          <div class="day" role="tabpanel" id="day-sat" aria-labelledby="tab-sat" tabindex="0">
+            <h3>{{ section.settings.heading_6 }}</h3>
+            <ul class="slots">
+              <li class="slot z5"><time>8:00 AM</time><span class="slot__class">Big Room Ignite</span><span class="slot__coach">Dani Reyes and Kofi Mensah</span><span class="spots spots--low">Waitlist</span><a href="{{ section.settings.link_21_url | default: '/pages/contact' }}">{{ section.settings.link_21 | escape }}</a></li>
+              <li class="slot z3"><time>9:15 AM</time><span class="slot__class">Iron</span><span class="slot__coach">Marcus Obi</span><span class="spots spots--low">2 left</span><a href="{{ section.settings.link_22_url | default: '/pages/contact' }}">{{ section.settings.link_22 | escape }}</a></li>
+              <li class="slot z4"><time>10:30 AM</time><span class="slot__class">Ride</span><span class="slot__coach">Priya Nandakumar</span><span class="spots">7 left</span><a href="{{ section.settings.link_23_url | default: '/pages/contact' }}">{{ section.settings.link_23 | escape }}</a></li>
+              <li class="slot z2"><time>11:45 AM</time><span class="slot__class">Flow</span><span class="slot__coach">Jess Albright</span><span class="spots">15 left</span><a href="{{ section.settings.link_24_url | default: '/pages/contact' }}">{{ section.settings.link_24 | escape }}</a></li>
+            </ul>
+          </div>
+          <div class="day" role="tabpanel" id="day-sun" aria-labelledby="tab-sun" tabindex="0">
+            <h3>{{ section.settings.heading_7 }}</h3>
+            <ul class="slots">
+              <li class="slot z4"><time>9:00 AM</time><span class="slot__class">Row</span><span class="slot__coach">Theo Lindqvist</span><span class="spots">10 left</span><a href="{{ section.settings.link_25_url | default: '/pages/contact' }}">{{ section.settings.link_25 | escape }}</a></li>
+              <li class="slot z2"><time>10:15 AM</time><span class="slot__class">Flow</span><span class="slot__coach">Jess Albright</span><span class="spots">13 left</span><a href="{{ section.settings.link_26_url | default: '/pages/contact' }}">{{ section.settings.link_26 | escape }}</a></li>
+              <li class="slot z4"><time>4:00 PM</time><span class="slot__class">Ride</span><span class="slot__coach">Priya Nandakumar</span><span class="spots">6 left</span><a href="{{ section.settings.link_27_url | default: '/pages/contact' }}">{{ section.settings.link_27 | escape }}</a></li>
+              <li class="slot z5"><time>5:15 PM</time><span class="slot__class">Ignite</span><span class="slot__coach">Kofi Mensah</span><span class="spots">5 left</span><a href="{{ section.settings.link_28_url | default: '/pages/contact' }}">{{ section.settings.link_28 | escape }}</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Book the slot before...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "This week on the floor"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Mon"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Tue"
+    },
+    {
+      "type": "text",
+      "id": "button_3",
+      "label": "Button 3",
+      "default": "Wed"
+    },
+    {
+      "type": "text",
+      "id": "button_4",
+      "label": "Button 4",
+      "default": "Thu"
+    },
+    {
+      "type": "text",
+      "id": "button_5",
+      "label": "Button 5",
+      "default": "Fri"
+    },
+    {
+      "type": "text",
+      "id": "button_6",
+      "label": "Button 6",
+      "default": "Sat"
+    },
+    {
+      "type": "text",
+      "id": "button_7",
+      "label": "Button 7",
+      "default": "Sun"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Monday"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_3",
+      "label": "Link 3",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_3_url",
+      "label": "Link 3: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_4",
+      "label": "Link 4",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_4_url",
+      "label": "Link 4: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Tuesday"
+    },
+    {
+      "type": "text",
+      "id": "link_5",
+      "label": "Link 5",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_5_url",
+      "label": "Link 5: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_6",
+      "label": "Link 6",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_6_url",
+      "label": "Link 6: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_7",
+      "label": "Link 7",
+      "default": "Join"
+    },
+    {
+      "type": "url",
+      "id": "link_7_url",
+      "label": "Link 7: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_8",
+      "label": "Link 8",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_8_url",
+      "label": "Link 8: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Wednesday"
+    },
+    {
+      "type": "text",
+      "id": "link_9",
+      "label": "Link 9",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_9_url",
+      "label": "Link 9: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_10",
+      "label": "Link 10",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_10_url",
+      "label": "Link 10: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_11",
+      "label": "Link 11",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_11_url",
+      "label": "Link 11: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_12",
+      "label": "Link 12",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_12_url",
+      "label": "Link 12: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Thursday"
+    },
+    {
+      "type": "text",
+      "id": "link_13",
+      "label": "Link 13",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_13_url",
+      "label": "Link 13: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_14",
+      "label": "Link 14",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_14_url",
+      "label": "Link 14: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_15",
+      "label": "Link 15",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_15_url",
+      "label": "Link 15: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_16",
+      "label": "Link 16",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_16_url",
+      "label": "Link 16: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Friday"
+    },
+    {
+      "type": "text",
+      "id": "link_17",
+      "label": "Link 17",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_17_url",
+      "label": "Link 17: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_18",
+      "label": "Link 18",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_18_url",
+      "label": "Link 18: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_19",
+      "label": "Link 19",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_19_url",
+      "label": "Link 19: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_20",
+      "label": "Link 20",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_20_url",
+      "label": "Link 20: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Saturday"
+    },
+    {
+      "type": "text",
+      "id": "link_21",
+      "label": "Link 21",
+      "default": "Join"
+    },
+    {
+      "type": "url",
+      "id": "link_21_url",
+      "label": "Link 21: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_22",
+      "label": "Link 22",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_22_url",
+      "label": "Link 22: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_23",
+      "label": "Link 23",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_23_url",
+      "label": "Link 23: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_24",
+      "label": "Link 24",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_24_url",
+      "label": "Link 24: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_7",
+      "label": "Heading 7",
+      "default": "Sunday"
+    },
+    {
+      "type": "text",
+      "id": "link_25",
+      "label": "Link 25",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_25_url",
+      "label": "Link 25: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_26",
+      "label": "Link 26",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_26_url",
+      "label": "Link 26: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_27",
+      "label": "Link 27",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_27_url",
+      "label": "Link 27: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_28",
+      "label": "Link 28",
+      "default": "Book"
+    },
+    {
+      "type": "url",
+      "id": "link_28_url",
+      "label": "Link 28: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Book the slot before...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

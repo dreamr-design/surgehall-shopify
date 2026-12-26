@@ -1,0 +1,47 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "hero": {
+      "type": "home-hero",
+      "settings": {}
+    },
+    "zonebar": {
+      "type": "home-zonebar",
+      "settings": {}
+    },
+    "zones": {
+      "type": "home-zones",
+      "settings": {}
+    },
+    "classes": {
+      "type": "home-classes",
+      "settings": {}
+    },
+    "schedule": {
+      "type": "home-schedule",
+      "settings": {}
+    },
+    "coach": {
+      "type": "home-coach",
+      "settings": {}
+    },
+    "results": {
+      "type": "home-results",
+      "settings": {}
+    },
+    "cta": {
+      "type": "home-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "zonebar",
+    "zones",
+    "classes",
+    "schedule",
+    "coach",
+    "results",
+    "cta"
+  ]
+}

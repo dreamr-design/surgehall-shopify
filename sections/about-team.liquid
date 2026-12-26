@@ -1,0 +1,115 @@
+<section class="section" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="team-title">Six leads. <span class="slant">Zero whistles.</span></h2>
+          <p class="lead muted">{{ section.settings.text_2 }}</p>
+        </div>
+        <ul class="team">
+          <li class="coach z5"><div class="avatar" aria-hidden="true"><span>DR</span></div><h3>{{ section.settings.heading }}</h3><div class="meta"><span>Co-founder, Ignite</span><span>Loves Z5</span></div><p>{{ section.settings.text_3 }}</p></li>
+          <li class="coach z3"><div class="avatar" aria-hidden="true"><span>MO</span></div><h3>{{ section.settings.heading_2 }}</h3><div class="meta"><span>Co-founder, Iron</span><span>Loves Z3</span></div><p>{{ section.settings.text_4 }}</p></li>
+          <li class="coach z4"><div class="avatar" aria-hidden="true"><span>PN</span></div><h3>{{ section.settings.heading_3 }}</h3><div class="meta"><span>Ride lead</span><span>Loves Z4</span></div><p>{{ section.settings.text_5 }}</p></li>
+          <li class="coach z2"><div class="avatar" aria-hidden="true"><span>TL</span></div><h3>{{ section.settings.heading_4 }}</h3><div class="meta"><span>Row lead</span><span>Loves Z2</span></div><p>{{ section.settings.text_6 }}</p></li>
+          <li class="coach z1"><div class="avatar" aria-hidden="true"><span>JA</span></div><h3>{{ section.settings.heading_5 }}</h3><div class="meta"><span>Flow lead</span><span>Loves Z1</span></div><p>{{ section.settings.text_7 }}</p></li>
+          <li class="coach z4"><div class="avatar" aria-hidden="true"><span>KM</span></div><h3>{{ section.settings.heading_6 }}</h3><div class="meta"><span>Athlete coaching</span><span>Loves Z4</span></div><p>{{ section.settings.text_8 }}</p></li>
+        </ul>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Six leads. Zero whistles.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The coaches"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Every lead coach programs their own format, teaches at least ten classes a week, and reads your zone report before you walk in."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Dani Reyes"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Former collegiate 400m runner who treats every interval like the last hundred meters. Wrote the first Ignite program on a diner napkin."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Marcus Obi"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Twelve years coaching powerlifting. Believes in boring, logged, progressive work and ringing the bell loudly when it pays off."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Priya Nandakumar"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Ex-bike messenger and track racer. Builds every playlist around the climbs and never repeats a song inside a month."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Theo Lindqvist"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Rowed lightweight at university in Uppsala. Can spot a rushed catch from across the room and will fix it kindly."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Jess Albright"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Physical therapy assistant turned coach, and the reason half the members can touch their toes again."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Kofi Mensah"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Runs every threshold test and twelve-week plan. Loves a clean spreadsheet almost as much as a heavy sled push."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Six leads. Zero whistles.",
+      "category": "About Surgehall: the story, the coaches, the rules of the floor"
+    }
+  ]
+}
+{% endschema %}

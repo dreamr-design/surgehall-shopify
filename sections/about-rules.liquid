@@ -1,0 +1,82 @@
+<section class="section alt" aria-labelledby="rules-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="rules-title">Rules of the <span class="slant">floor.</span></h2>
+        </div>
+        <ol class="rules">
+          <li><div><h3>{{ section.settings.heading }}</h3><p>{{ section.settings.text_2 }}</p></div></li>
+          <li><div><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></div></li>
+          <li><div><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></div></li>
+          <li><div><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_5 }}</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Rules of the floor.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "What we believe"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Effort is personal"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Your zone 4 belongs to you. We coach the heart in front of us, not the number on the bar next to it."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Show the work"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Every class ends with a zone report. If it is not measured, it is a guess, and we do not coach on guesses."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Hard days, easy days"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Redline is a tool, not a lifestyle. We program recovery on purpose so the hard days stay hard."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Nobody trains alone"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Coaches learn names by week two, and the 6 AM crew will notice if you skip. That is the point."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Rules of the floor.",
+      "category": "About Surgehall: the story, the coaches, the rules of the floor"
+    }
+  ]
+}
+{% endschema %}

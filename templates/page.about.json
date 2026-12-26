@@ -1,0 +1,42 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehero": {
+      "type": "about-page-hero",
+      "settings": {}
+    },
+    "numbers": {
+      "type": "about-numbers",
+      "settings": {}
+    },
+    "story": {
+      "type": "about-story",
+      "settings": {}
+    },
+    "timeline": {
+      "type": "about-timeline",
+      "settings": {}
+    },
+    "team": {
+      "type": "about-team",
+      "settings": {}
+    },
+    "rules": {
+      "type": "about-rules",
+      "settings": {}
+    },
+    "cta": {
+      "type": "about-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehero",
+    "numbers",
+    "story",
+    "timeline",
+    "team",
+    "rules",
+    "cta"
+  ]
+}

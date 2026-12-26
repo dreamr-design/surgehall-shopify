@@ -1,0 +1,37 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehero": {
+      "type": "pricing-page-hero",
+      "settings": {}
+    },
+    "zonebar": {
+      "type": "pricing-zonebar",
+      "settings": {}
+    },
+    "plans": {
+      "type": "pricing-plans",
+      "settings": {}
+    },
+    "compare": {
+      "type": "pricing-compare",
+      "settings": {}
+    },
+    "faq": {
+      "type": "pricing-faq",
+      "settings": {}
+    },
+    "cta": {
+      "type": "pricing-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehero",
+    "zonebar",
+    "plans",
+    "compare",
+    "faq",
+    "cta"
+  ]
+}

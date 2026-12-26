@@ -1,0 +1,22 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehero": {
+      "type": "blog-page-hero",
+      "settings": {}
+    },
+    "zonebar": {
+      "type": "blog-zonebar",
+      "settings": {}
+    },
+    "section": {
+      "type": "blog-section",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehero",
+    "zonebar",
+    "section"
+  ]
+}

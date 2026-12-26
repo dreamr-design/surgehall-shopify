@@ -1,0 +1,137 @@
+<section class="section dark" id="classes" aria-labelledby="classes-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="classes-title">Pick a class. <span class="slant">Pick a zone.</span></h2>
+          <p class="lead muted">{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="classes">
+          <article class="class-card z5">
+            <figure class="class-card__media"><img width="1066" height="1600" data-natural src="{{ 'img-class-ignite.jpg' | asset_url }}" alt="An athlete mid pull-up on a steel rig, shot from behind in black and white" loading="lazy"></figure>
+            <div class="class-card__body">
+              <h3>{{ section.settings.heading }}</h3>
+              <div class="meta"><span>45 min</span><span>HIIT</span><span class="meter" data-peak="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sr-only">Peaks in zone 5 of 5</span></div>
+              <p>{{ section.settings.text_3 }}</p>
+            </div>
+          </article>
+          <article class="class-card z3">
+            <figure class="class-card__media"><img width="1600" height="1067" data-natural src="{{ 'img-class-iron.jpg' | asset_url }}" alt="An athlete gripping a loaded barbell before a deadlift on a rubber gym floor" loading="lazy"></figure>
+            <div class="class-card__body">
+              <h3>{{ section.settings.heading_2 }}</h3>
+              <div class="meta"><span>50 min</span><span>Strength</span><span class="meter" data-peak="3" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sr-only">Peaks in zone 3 of 5</span></div>
+              <p>{{ section.settings.text_4 }}</p>
+            </div>
+          </article>
+          <article class="class-card z4">
+            <figure class="class-card__media"><img width="1600" height="1067" data-natural src="{{ 'img-class-ride.jpg' | asset_url }}" alt="Rows of indoor cycling bikes lined up across a bright studio floor" loading="lazy"></figure>
+            <div class="class-card__body">
+              <h3>{{ section.settings.heading_3 }}</h3>
+              <div class="meta"><span>45 min</span><span>Cycle</span><span class="meter" data-peak="4" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sr-only">Peaks in zone 4 of 5</span></div>
+              <p>{{ section.settings.text_5 }}</p>
+            </div>
+          </article>
+          <article class="class-card z4">
+            <div class="art-row" aria-hidden="true"><span>500M SPLIT</span><strong>1:52</strong></div>
+            <div class="class-card__body">
+              <h3>{{ section.settings.heading_4 }}</h3>
+              <div class="meta"><span>30 min</span><span>Erg</span><span class="meter" data-peak="4" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sr-only">Peaks in zone 4 of 5</span></div>
+              <p>{{ section.settings.text_6 }}</p>
+            </div>
+          </article>
+          <article class="class-card z2">
+            <figure class="class-card__media"><img width="1600" height="1067" data-natural src="{{ 'img-class-flow.jpg' | asset_url }}" alt="A class holding a kneeling leg lift on mats in a sunlit brick studio" loading="lazy"></figure>
+            <div class="class-card__body">
+              <h3>{{ section.settings.heading_5 }}</h3>
+              <div class="meta"><span>40 min</span><span>Mobility</span><span class="meter" data-peak="2" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sr-only">Peaks in zone 2 of 5</span></div>
+              <p>{{ section.settings.text_7 }}</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Pick a class. Pick a...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Five formats"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Each format has a peak zone, shown on the meter. Mix them however you like: most members land on three Ignite or Iron sessions and one Flow a week."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Ignite"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Treadmill sprints, sled pushes, and bodyweight rounds in timed blocks. The loudest room in the building, on purpose."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Iron"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Coached barbell and dumbbell strength in three-week blocks. Every set is logged, so the weight goes up when you do."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Ride"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Climbs and sprints to a loud playlist, with your zone on the screen and the room riding as one pack."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Row"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Short, sharp rowing intervals. Brutal on the lungs, kind to the joints, and the fastest half hour on the schedule."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Flow"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Mobility, core, and breath work to undo the week. It counts as training, not a day off."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pick a class. Pick a...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

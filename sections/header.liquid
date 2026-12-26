@@ -1,0 +1,84 @@
+<a class="skip-link" href="{{ section.settings.link_url | default: '#main' }}">{{ section.settings.link | escape }}</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="{{ routes.root_url }}" aria-label="{{ section.settings.logo_spoken_name | escape }}">
+        <svg viewBox="0 0 52 34" aria-hidden="true"><path class="logo-plate" d="M9 0h43l-9 34H0z"/><path class="logo-beat" d="M5 19h11l4-9 5 16 5-12 3 5h12"/></svg>
+        <span>{{ section.settings.logo | escape }}</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          {% if section.settings.menu.links.size > 0 %}{% for link in section.settings.menu.links %}<li><a href="{{ link.url }}"{% if link.active %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>{% endfor %}{% else %}<li><a href="{{ routes.root_url }}"{% if template.name == 'index' %} aria-current="page"{% endif %}>Home</a></li>
+          <li><a href="{{ routes.root_url }}#schedule">Schedule</a></li>
+          <li><a href="/pages/pricing"{% if template == 'page.pricing' %} aria-current="page"{% endif %}>Pricing</a></li>
+          <li><a href="/pages/about"{% if template == 'page.about' %} aria-current="page"{% endif %}>About</a></li>
+          <li><a href="/blogs/news"{% if template.name == 'blog' %} aria-current="page"{% endif %}>Blog</a></li>
+          <li><a href="/pages/contact"{% if template == 'page.contact' %} aria-current="page"{% endif %}>Contact</a></li>{% endif %}<li class="shop-links">{% if shop.customer_accounts_enabled %}<a href="{{ routes.account_url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span class="shop-hidden">{{ 'shop.header.account' | t }}</span></a>{% endif %}<a href="{{ routes.cart_url }}"{% if template.name == 'cart' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v14H3zM8 8V6a4 4 0 0 1 8 0v2"/></svg><span class="shop-links__count" aria-hidden="true">{{ cart.item_count }}</span><span class="shop-hidden">{{ 'shop.header.cart' | t: count: cart.item_count }}</span></a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--sm" href="{{ section.settings.button_url | default: '/pages/contact' }}">{{ section.settings.button | escape }}</a>
+      </div>
+    </div>
+  </header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu",
+      "default": "main-menu"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "Skip to content"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to #main"
+    },
+    {
+      "type": "text",
+      "id": "logo",
+      "label": "Logo",
+      "default": "Surgehall"
+    },
+    {
+      "type": "text",
+      "id": "logo_spoken_name",
+      "label": "Logo spoken name",
+      "default": "Surgehall Athletic Club home"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Free class"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "enabled_on": {
+    "groups": [
+      "header"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Header"
+    }
+  ]
+}
+{% endschema %}

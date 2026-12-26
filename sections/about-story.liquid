@@ -1,0 +1,58 @@
+<section class="section" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="story-title">A stopwatch, nine bikes, and a lease on <span class="slant">Foundry Lane.</span></h2>
+        </div>
+        <div class="prose">
+          <p>{{ section.settings.text_2 }}</p>
+          <p>{{ section.settings.text_3 }}</p>
+          <p>{{ section.settings.text_4 }}</p>
+          <p>{{ section.settings.text_5 }}</p>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "A stopwatch, nine...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "How it started"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Back in the spring of 2017, Dani was coaching sprint intervals at a big-box gym and Marcus was running a strength program out of a garage in Globeville. They kept meeting the same people: members who worked hard, never saw results, and had no idea whether today was an easy day or a hard one."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Their answer was a heart-rate strap and a screen. If everyone in the room could see their own effort in color, coaches could stop guessing, members could stop sandbagging, and a beginner could train next to a triathlete without either one feeling out of place."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "They signed a lease on a former tire shop in RiNo with a leaking roof and a very good loading door. The first classes ran on nine secondhand bikes and a borrowed sound system. Forty people came the first week. Most of them still train here."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Surgehall has grown into five formats, eleven coaches, and a recovery room upstairs, but the idea has not changed: every class is coded by zone, every coach knows your numbers, and nobody coasts."
+    }
+  ],
+  "presets": [
+    {
+      "name": "A stopwatch, nine...",
+      "category": "About Surgehall: the story, the coaches, the rules of the floor"
+    }
+  ]
+}
+{% endschema %}

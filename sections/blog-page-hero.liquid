@@ -1,0 +1,34 @@
+<section class="page-hero dark">
+      <span class="reg reg--tr" aria-hidden="true">+</span>
+      <div class="wrap">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h1>Notes from the <span class="slant">floor.</span></h1>
+        <p class="lead">{{ section.settings.text_2 }}</p>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Notes from the floor.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The Zone Report"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "The Surgehall coaches write down what they teach: heart-rate training, strength blocks, playlists, mobility, and how to survive your first month. A new post every six weeks or so, on a Tuesday."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Notes from the floor.",
+      "category": "The Zone Report: training notes from Surgehall Athletic Club"
+    }
+  ]
+}
+{% endschema %}

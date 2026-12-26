@@ -1,0 +1,95 @@
+<section class="section dark" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="timeline-title">How the room <span class="slant">heated up.</span></h2>
+        </div>
+        <ol class="timeline">
+          <li class="z1"><span class="year">2017</span><div><h3>{{ section.settings.heading }}</h3><p>{{ section.settings.text_2 }}</p></div></li>
+          <li class="z2"><span class="year">2019</span><div><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></div></li>
+          <li class="z3"><span class="year">2020</span><div><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></div></li>
+          <li class="z4"><span class="year">2022</span><div><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_5 }}</p></div></li>
+          <li class="z5"><span class="year">2024</span><div><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_6 }}</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "How the room heated up.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Timeline"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Nine bikes and a borrowed speaker"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Ride and the first version of Ignite launch in the old tire shop. Forty members in week one."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "The Iron floor opens"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Marcus moves his strength program in, and the back half of the building becomes racks, platforms, and a very loud PR bell."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Class in the parking lot"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Outdoor Ignite runs in painted boxes on the asphalt for eleven months. The zone screen moves to a truck trailer."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Coaching goes one to one"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Kofi Mensah builds the Athlete program: threshold tests, custom zones, and twelve-week plans."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Row and the recovery room"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "A second floor opens with twenty rowers, a sauna, and two cold plunges. Membership passes a thousand."
+    }
+  ],
+  "presets": [
+    {
+      "name": "How the room heated up.",
+      "category": "About Surgehall: the story, the coaches, the rules of the floor"
+    }
+  ]
+}
+{% endschema %}
